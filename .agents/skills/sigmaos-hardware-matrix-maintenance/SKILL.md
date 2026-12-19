@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hardware-matrix-maintenance
-description: Maintain SigmaOS-hardware-matrix (system): Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation
+description: "Maintain SigmaOS-hardware-matrix (system): Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation"
 ---
 
 # SigmaOS-hardware-matrix Maintenance & Parity Skill
