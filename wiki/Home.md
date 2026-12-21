@@ -4,7 +4,7 @@ Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation
 
 ## Overview
 
-`SigmaOS-hardware-matrix` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-hardware-matrix` — Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
