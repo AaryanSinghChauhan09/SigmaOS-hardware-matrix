@@ -7,7 +7,7 @@ description = "Hardware compatibility database: GPU, WiFi, BT, audio, suspend/re
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hardware-matrix"]
 depends_on = []
 
 [maturity]
