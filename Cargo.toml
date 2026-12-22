@@ -3,7 +3,7 @@ name = "SigmaOS-hardware-matrix"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS hardware_matrix component"
+description = "Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation"
 
 [lib]
 name = "hardware_matrix"
