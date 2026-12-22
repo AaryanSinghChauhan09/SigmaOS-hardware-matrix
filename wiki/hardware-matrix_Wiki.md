@@ -4,7 +4,7 @@ Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hardware-matrix`
 - **Maturity:** Implemented
 - **Language:** rust
 
